@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://impulsodigitalpt.github.io/glamour-estetica-e-spa-valongo/sitemap.xml

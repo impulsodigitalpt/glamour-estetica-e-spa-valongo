@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#b45332">
+    <meta name="description" content="Menu digital">
+    <title>Menu digital</title>
+    <link rel="stylesheet" href="menu.css?v=20260726-dark">
+      <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  </head>
+  <body class="is-loading">
+    <a class="skip-link" href="#menu-content">Saltar para o menu</a>
+
+    <nav class="category-bar" aria-label="Categorias do menu">
+      <div class="menu-shell category-scroll" id="category-nav"></div>
+    </nav>
+
+    <main id="menu-content" class="menu-shell">
+      <section class="menu-tools" aria-label="Pesquisar no menu">
+        <label class="search-field">
+          <span class="sr-only">Pesquisar prato ou bebida</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+          <input id="menu-search" type="search" autocomplete="off" placeholder="Pesquisar no menu...">
+        </label>
+        <button class="clear-search" id="clear-search" type="button" hidden>Limpar pesquisa</button>
+      </section>
+
+      <div class="menu-status" id="menu-status" role="status">
+        <span class="status-spinner" aria-hidden="true"></span>
+        <p>A carregar o menu...</p>
+      </div>
+      <div id="menu-sections" class="menu-sections" hidden></div>
+    </main>
+
+    <footer class="menu-footer">
+      <div class="menu-shell">
+        <p><strong id="footer-business-name">Menu digital</strong><span id="footer-note">Preços com IVA incluído à taxa legal em vigor.</span></p>
+        <a href="../">Visitar website</a>
+      </div>
+    </footer>
+
+    <script>window.__MENU_BOOTSTRAP__ = {"version":1,"updatedAt":"2026-08-11T14:49:05+00:00","business":{"name":"Glamour Estética e Spa / Valongo","logo":"../site-icon.png"},"settings":{"enabled":false,"template":"menu-classic","title":"Menu","subtitle":"Descobre a nossa carta.","currency":"EUR","appearance":"light","locale":"pt-PT","note":"Preços com IVA incluído à taxa legal em vigor.","showUnavailable":true},"theme":{"primary":"#0f766e","secondary":"#a21caf","accent":"#a7f3d0","dark":"#1b2633"},"categories":[{"id":"entradas","name":"Entradas","description":"","enabled":true,"items":[]},{"id":"pratos-principais","name":"Pratos principais","description":"","enabled":true,"items":[]},{"id":"sobremesas","name":"Sobremesas","description":"","enabled":true,"items":[]},{"id":"bebidas","name":"Bebidas","description":"","enabled":true,"items":[]}]};</script>
+    <script src="menu.js?v=20260726-dark"></script>
+  </body>
+</html>
